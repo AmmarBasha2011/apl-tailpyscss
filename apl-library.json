@@ -3,7 +3,7 @@
  "package": "tailpyscss",
  "version": "1.0.0",
  "title": "مكتبة tailpyscss للغة APL",
- "description": "مكتبة tailpyscss للغة APL. كلمات عربية للغة APL تلف حزمة tailpyscss.",
+ "description": "توليد أصناف CSS بأسلوب utility-first بأسماء عربية: البناء والتجميع.",
  "entry": "tailpyscss_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
